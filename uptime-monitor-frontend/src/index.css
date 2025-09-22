@@ -1,0 +1,39 @@
+/* /uptime-monitor-frontend/src/index.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+  margin: 0;
+  /* The default background is now set in the theme, but the blobs provide the gradient effect */
+  background-color: #1a202c;
+  overflow: hidden; /* Prevent scrollbars from the blobs */
+  position: relative;
+}
+
+/* Top-left blob */
+body::before {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background-color: rgba(40, 167, 69, 0.15); /* Muted green from theme */
+  top: -150px;
+  left: -250px;
+  filter: blur(120px);
+  z-index: -1;
+}
+
+/* Bottom-right blob */
+body::after {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background-color: rgba(45, 55, 72, 0.3); /* Muted dark blue from theme */
+  bottom: -150px;
+  right: -250px;
+  filter: blur(120px);
+  z-index: -1;
+}
